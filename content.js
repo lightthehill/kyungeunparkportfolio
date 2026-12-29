@@ -158,7 +158,7 @@ White Clay and Oriental painting pigments on paper
 켄트지에 백토, 동양화 채색
 59 x 84 cm`,
           image: "images/me and sun.jpg",
-          crop: [20.6, 19.4, 17.5, 19.1],
+          /*crop: [20.6, 19.4, 17.5, 19.1],*/
           textLeft: ``,
           textRight: ``,
           installationViews: [],
@@ -227,7 +227,7 @@ Oriental painting pigments on hanji
           captionRight: `2026
 연선지에 동양화 채색
 25 x 25 cm`,
-          image: "",
+          image: "images/abstract.jpg",
           textLeft: `about this work`,
           textRight: `작품 설명`,
           installationViews: [],
