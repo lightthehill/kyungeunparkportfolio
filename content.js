@@ -114,7 +114,7 @@ White Clay and Oriental painting pigments on paper
         {
           title: "star, rock, light",
           place: [671, 583],
-          lineTo: "me and the sun",
+          lineTo: "the sun and I",
           koreanTitle: "별, 돌, 빛",
           captionLeft: `2026
 White Clay and Oriental painting pigments on paper
