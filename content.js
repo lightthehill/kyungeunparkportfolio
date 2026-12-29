@@ -278,7 +278,7 @@ size`,
 재료
 크기`,
           image: "",
-          textLeft: `about this work`,
+          textLeft: `https://youtu.be/vaPbOPkFJKg?si=1jluGtH1pFFqjJJm `,
           textRight: `작품 설명`,
           installationViews: [],
         },
