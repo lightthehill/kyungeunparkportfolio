@@ -207,7 +207,7 @@ Oriental painting pigments on hanji
           captionRight: `2026
 연선지에 동양화 채색
 25 x 25 cm`,
-          image: "",
+          image: "images/whitedwarf.jpg",
           size: 37,
           textLeft: `about this work`,
           textRight: `작품 설명`,
@@ -225,7 +225,7 @@ Oriental painting pigments on hanji
           captionRight: `2026
 연선지에 동양화 채색
 22.7 × 15.8 cm`,
-          image: "",
+          image: "images/star bird.jpg",
           size: 25,
           textLeft: `about this work`,
           textRight: `작품 설명`,
