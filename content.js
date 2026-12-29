@@ -122,7 +122,7 @@ White Clay and Oriental painting pigments on paper
           captionRight: `2026
 켄트지에 백토, 동양화 채색
 22.7 x 15.8 cm (x2)`,
-          image: "",
+          image: "images/star rock.jpg",
           textLeft: `I had a star and a rock on my hands.`,
           textRight: `내 손 위 별과 돌.`,
           installationViews: [],
