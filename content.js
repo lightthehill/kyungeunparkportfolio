@@ -16,8 +16,13 @@
    Put the picture in the "images" folder, then write its name:
    image: "images/bus.jpg"        (a grey box shows until you do)
 
-   IF THE PICTURE LOOKS SMALL
-   The photo has white space around the artwork. "crop" hides it:
+   HOW BIG THE PICTURE IS
+   size: 100  is as wide as the English + Korean texts together. Bigger number,
+   bigger picture (up to 120). Big works are about 100-110, small ones about 25-45.
+   A picture never gets taller than the screen. No size line means 100.
+
+   IF THE PHOTO HAS WHITE SPACE AROUND THE ARTWORK
+   "crop" hides it:
    crop: [3, 6, 3, 4]             (how much to hide, in %: top, right, bottom, left)
    No white space? Then delete the crop line.
    If you change a picture, change or delete its crop line too.
@@ -49,6 +54,7 @@ Animal glue and Oriental painting pigments on cotton
 광목에 아교, 동양화 채색
 164 × 234 cm`,
           image: "images/bus.jpg",
+          size: 110,
           crop: [3, 5, 3, 4],
           textLeft: `An Unforgettable Sunset Seen from the Bus, and Countless Cups of Tea`,
           textRight: `버스에서 본 잊을 수 없는 노을 그리고 무수히 많이 마신 차들`,
@@ -69,6 +75,7 @@ Animal glue and Oriental painting pigments on cotton
 광목에 아교, 동양화 채색
 164 x 200 cm`,
           image: "images/teacupuniverses.jpg",
+          size: 100,
           crop: [0, 6, 0, 9],
           textLeft: `stars and planets orbiting around a tea cup`,
           textRight: `별과 행성들, 찻잔 주위를 공전한다.`,
@@ -87,6 +94,7 @@ Animal glue and Oriental painting pigments on cotton
 광목에 아교, 동양화 채색
 164 x 234 cm`,
           image: "images/birds.jpg",
+          size: 110,
           crop: [2.5, 4.5, 0, 4.5],
           textLeft: `me, coyote and a fox at a lake where seagulls are circling the sky`,
           textRight: `나, 코요테와 여우. 새들이 원을 그리는 강가에서.`,
@@ -105,6 +113,7 @@ White Clay and Oriental painting pigments on paper
 켄트지에 백토, 동양화 채색 
 22.0 x 27.3 cm (x3)`,
           image: "images/passtheeyes.jpg",
+          size: 100,
           crop: [39, 16.5, 34, 16],
           textLeft: `When I look into someone's eye, I see another world far far away.`,
           textRight: `누군가의 눈을 보다보면, 더 멀리 있는 세계가 보인다.`,
@@ -123,6 +132,8 @@ White Clay and Oriental painting pigments on paper
 켄트지에 백토, 동양화 채색
 22.7 x 15.8 cm (x2)`,
           image: "images/star rock.jpg",
+          size: 45,
+          crop: [30, 31.2, 33.2, 33.9],
           textLeft: `I had a star and a rock on my hands.`,
           textRight: `내 손 위 별과 돌.`,
           installationViews: [],
@@ -140,6 +151,7 @@ Animal glue and Oriental painting pigments on cotton
 광목에 아교, 동양화 채색
 230 x 110 cm`,
           image: "images/seed.jpg",
+          size: 44,
           crop: [3.5, 37, 1.5, 36.5],
           textLeft: `moons and a watermelon seed.`,
           textRight: `여러 달들과 수박씨`,
@@ -158,7 +170,8 @@ White Clay and Oriental painting pigments on paper
 켄트지에 백토, 동양화 채색
 59 x 84 cm`,
           image: "images/me and sun.jpg",
-          /*crop: [20.6, 19.4, 17.5, 19.1],*/
+          size: 70,
+          crop: [20.6, 19.4, 17.5, 19.1],
           textLeft: ``,
           textRight: ``,
           installationViews: [],
@@ -176,6 +189,7 @@ Animal glue and Oriental painting pigments on hanji
 연선지에 아교, 동양화 채색
 151 x 101 cm`,
           image: "images/facing the sun.jpg",
+          size: 61,
           crop: [9, 12, 8.8, 12],
           textLeft: `about this work`,
           textRight: `작품 설명`,
@@ -194,6 +208,7 @@ Oriental painting pigments on hanji
 연선지에 동양화 채색
 25 x 25 cm`,
           image: "",
+          size: 37,
           textLeft: `about this work`,
           textRight: `작품 설명`,
           installationViews: [],
@@ -211,6 +226,7 @@ Oriental painting pigments on hanji
 연선지에 동양화 채색
 22.7 × 15.8 cm`,
           image: "",
+          size: 25,
           textLeft: `about this work`,
           textRight: `작품 설명`,
           installationViews: [],
@@ -228,6 +244,7 @@ Oriental painting pigments on hanji
 연선지에 동양화 채색
 25 x 25 cm`,
           image: "images/abstract.jpg",
+          size: 37,
           textLeft: `about this work`,
           textRight: `작품 설명`,
           installationViews: [],

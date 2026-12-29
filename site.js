@@ -132,6 +132,7 @@ function mainPicture(w, title) {
   if (!w.image) return picture('', title, 'main-image');
   const [t, r, b, l] = [0, 1, 2, 3].map(i => Math.min(49, Math.max(0, Number(w.crop?.[i]) || 0)) / 100);
   const img = picture(w.image, title), frame = el('div', { class: 'main-image frame' }, img);
+  frame.style.setProperty('--size', Math.min(120, Math.max(10, Number(w.size) || 100)) / 100);
   img.style.cssText = `width:${100 / (1 - l - r)}%;height:${100 / (1 - t - b)}%;left:${-100 * l / (1 - l - r)}%;top:${-100 * t / (1 - t - b)}%`;
   img.onload = () => frame.style.setProperty('--ratio', img.naturalWidth * (1 - l - r) / (img.naturalHeight * (1 - t - b)));
   return frame;

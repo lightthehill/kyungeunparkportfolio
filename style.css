@@ -86,8 +86,8 @@ h1.right, .right h1 { font-size: max(calc(17.3 * var(--u)), 15px); line-height: 
 .caption, .views-title { color: var(--text); }
 .caption { min-height: calc(251 * var(--u)); padding-bottom: calc(50 * var(--u)); }
 .main-image { margin-left: calc(555 * var(--u)); width: calc(1136 * var(--u)); }
-/* as wide as both text columns, but never taller than the screen */
-.frame { --ratio: 1.45; position: relative; overflow: hidden; aspect-ratio: var(--ratio); max-width: calc(max(88vh, 420px) * var(--ratio)); }
+/* --size 1 = as wide as both text columns; never taller than the screen */
+.frame { --ratio: 1.45; --size: 1; width: calc(1136 * var(--u) * var(--size)); position: relative; overflow: hidden; aspect-ratio: var(--ratio); max-width: calc(max(88vh, 420px) * var(--ratio)); }
 .frame img { position: absolute; max-width: none; }
 .about { margin-top: calc(84.5 * var(--u)); min-height: calc(320 * var(--u)); padding-bottom: calc(100 * var(--u)); }
 .about .left { width: calc(600 * var(--u)); }
@@ -136,6 +136,7 @@ img { display: block; width: 100%; height: auto; }
   .caption { margin-top: 20px; }
   .artwork .row p.right:not(:empty) { margin-top: 1em; }
   .main-image { margin: 32px 0 0; width: 100%; }
+  .frame { width: min(100%, 50% + 50% * var(--size)); }   /* small works shrink less on phones */
   .about, .views-title { margin-top: 40px; }
   .columns .views-title h2:not(:empty) { margin-top: 0; }
   .views { margin: 16px 0 0; width: 100%; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
