@@ -72,8 +72,11 @@ h1.right, .right h1 { font-size: max(calc(17.3 * var(--u)), 15px); line-height: 
 .statement .left p { font-size: max(calc(14.6 * var(--u)), 14px); line-height: 1.405; letter-spacing: -.033em; }
 .cv .left { width: calc(610 * var(--u)); }
 .cv .left p, .cv .right p { text-align: left; }
+.row p a { text-decoration: underline; text-decoration-thickness: max(1px, .06em); text-underline-offset: .22em; }
+.row p a:hover { color: #000; }
+.contact p a { text-decoration: none; }
 .contact p > * { display: block; width: fit-content; }
-.contact a:hover { text-decoration: underline; text-underline-offset: .22em; }
+.contact p a:hover { text-decoration: underline; text-underline-offset: .22em; }
 
 /* ---------- one artwork ---------- */
 .artwork h1 { color: var(--accent); padding-top: calc(382 * var(--u) - .65em); min-height: calc(444 * var(--u)); }

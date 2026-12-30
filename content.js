@@ -56,8 +56,8 @@ Animal glue and Oriental painting pigments on cotton
           image: "images/bus.jpg",
           size: 110,
           crop: [3, 5, 3, 4],
-          textLeft: `An Unforgettable Sunset Seen from the Bus, and Countless Cups of Tea`,
-          textRight: `버스에서 본 잊을 수 없는 노을 그리고 무수히 많이 마신 차들`,
+          textLeft: `An unforgettable sunset seen from the bus, and countless cups of tea.`,
+          textRight: `버스에서 본 잊을 수 없는 노을 그리고 무수히 많이 마신 차들.`,
           /* As many as you like. An empty "" shows a grey box.
              With no pictures at all,  []  , this section is hidden. */
           installationViews: ["images/install2.jpg", "images/install1.jpg"],
@@ -77,7 +77,7 @@ animal glue and oriental painting pigments on cotton
           image: "images/teacupuniverses.jpg",
           size: 100,
           crop: [0, 6, 0, 9],
-          textLeft: `stars and planets orbiting around a tea cup`,
+          textLeft: `Stars and planets orbiting around a tea cup.`,
           textRight: `별과 행성들, 찻잔 주위를 공전한다.`,
           installationViews: ["images/install2.jpg", "images/install1.jpg"],
         },
@@ -96,7 +96,7 @@ animal glue and oriental painting pigments on cotton
           image: "images/birds.jpg",
           size: 110,
           crop: [2.5, 4.5, 0, 4.5],
-          textLeft: `me, coyote and a fox at a lake where seagulls are circling the sky`,
+          textLeft: `Me, coyote and a fox at a lake where seagulls are circling the sky.`,
           textRight: `나, 코요테와 여우. 새들이 원을 그리는 강가에서.`,
           installationViews: ["images/install2.jpg", "images/install1.jpg"],
         },
@@ -153,7 +153,7 @@ animal glue and oriental painting pigments on cotton
           image: "images/seed.jpg",
           size: 44,
           crop: [3.5, 37, 1.5, 36.5],
-          textLeft: `moons and a watermelon seed.`,
+          textLeft: `Moons and a watermelon seed.`,
           textRight: `여러 달들과 수박씨`,
           installationViews: [],
         },
@@ -288,15 +288,15 @@ Oriental painting pigments on hanji
           title: "going back to the start",
           place: [1462, 482],
           lineTo: "",
-          koreanTitle: "한글 제목",
-          captionLeft: `year
-materials
-size`,
-          captionRight: `연도
-재료
-크기`,
-          image: "",
-          textLeft: `https://youtu.be/vaPbOPkFJKg?si=1jluGtH1pFFqjJJm `,
+          koreanTitle: "시작으로 되돌아가기",
+          captionLeft: `2024
+animation
+3m 15s`,
+          captionRight: `2024
+애니메이션
+3분 15초`,
+          image: "images/animation.jpeg",
+          textLeft: `[link](https://youtu.be/vaPbOPkFJKg?si=1jluGtH1pFFqjJJm)`,
           textRight: `작품 설명`,
           installationViews: [],
         },

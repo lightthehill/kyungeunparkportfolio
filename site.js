@@ -20,7 +20,14 @@ function el(tag, attrs = {}, ...kids) {
 }
 const slug = t => t.trim().toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '');
 const flat = t => t.replace(/\s+/g, ' ').trim();
-const both = (tag, cls, l, r) => el('div', { class: 'row ' + cls }, el(tag, { class: 'left' }, l || ''), el(tag, { class: 'right' }, r || ''));
+// [words](address) inside a text becomes a link
+const link = (text, href) => el('a', { href, ...(/^http/i.test(href) ? { target: '_blank', rel: 'noopener' } : {}) }, text);
+const rich = t => (t || '').split(/(\[[^\[\]]+\]\([^()\s]+(?:\([^()\s]*\)[^()\s]*)*\))/).map((part, i) => {
+  if (i % 2 === 0) return part;
+  const cut = part.indexOf(']('), words = part.slice(1, cut), to = part.slice(cut + 2, -1);
+  return link(words, /^(https?:|mailto:|tel:|#)/i.test(to) ? to : to.includes('@') && !to.includes('/') ? 'mailto:' + to : 'https://' + to);
+});
+const both = (tag, cls, l, r) => el('div', { class: 'row ' + cls }, el(tag, { class: 'left' }, ...rich(l)), el(tag, { class: 'right' }, ...rich(r)));
 const picture = (src, alt, cls) => src ? el('img', { src, alt, class: cls }) : el('div', { class: 'empty ' + (cls || '') });
 
 if (typeof CONTENT === 'undefined') {
@@ -151,7 +158,7 @@ function artworkPage(id) {
 }
 function textPage(cls, left, right) {
   const col = (side, [heading, title, text]) => el('div', { class: side },
-    el('h1', {}, heading || ''), el('h2', {}, title || ''), el('p', {}, ...[text || ''].flat()));
+    el('h1', {}, heading || ''), el('h2', {}, ...rich(title)), el('p', {}, ...(Array.isArray(text) ? text : rich(text))));
   return el('div', { class: 'columns text ' + cls }, el('div', { class: 'row' }, col('left', left), right ? col('right', right) : null));
 }
 const sides = (cls, c) => textPage(cls, [c.headingLeft, c.titleLeft, c.textLeft], [c.headingRight, c.titleRight, c.textRight]);
@@ -161,7 +168,7 @@ const PAGES = {
   statement: () => sides('statement', CONTENT.statement),
   cv: () => sides('cv', CONTENT.cv),
   contact: () => textPage('contact', [CONTENT.contact.heading, '', CONTENT.contact.lines.map(c => c.link
-    ? el('a', { href: c.link, ...(/^http/.test(c.link) ? { target: '_blank', rel: 'noopener' } : {}) }, c.text)
+    ? link(c.text, c.link)
     : el('span', {}, c.text))]),
 };
 
