@@ -69,7 +69,7 @@ Animal glue and Oriental painting pigments on cotton
           lineTo: "",
           koreanTitle: "찻잔 우주",
           captionLeft: `2026
-Animal glue and Oriental painting pigments on cotton
+animal glue and oriental painting pigments on cotton
 164 x 200 cm`,
           captionRight: `2026
 광목에 아교, 동양화 채색
@@ -88,7 +88,7 @@ Animal glue and Oriental painting pigments on cotton
           lineTo: "",
           koreanTitle: "노을 지는 강가에서 원을 그리는 새들",
           captionLeft: `2026
-Animal glue and Oriental painting pigments on cotton
+animal glue and oriental painting pigments on cotton
 164 x 234 cm`,
           captionRight: `2026
 광목에 아교, 동양화 채색
@@ -107,7 +107,7 @@ Animal glue and Oriental painting pigments on cotton
           lineTo: "",
           koreanTitle: "눈동자 너머로 보이는 세계",
           captionLeft: `2026
-White Clay and Oriental painting pigments on paper
+white Clay and oriental painting pigments on paper
 22.0 x 27.3 cm (x3)`,
           captionRight: `2026
 켄트지에 백토, 동양화 채색 
@@ -126,7 +126,7 @@ White Clay and Oriental painting pigments on paper
           lineTo: "the sun and I",
           koreanTitle: "별, 돌, 빛",
           captionLeft: `2026
-White Clay and Oriental painting pigments on paper
+white clay and oriental painting pigments on paper
 22.7 x 15.8 cm (x2)`,
           captionRight: `2026
 켄트지에 백토, 동양화 채색
@@ -145,7 +145,7 @@ White Clay and Oriental painting pigments on paper
           lineTo: "",
           koreanTitle: "수박씨를 사랑해",
           captionLeft: `2026
-Animal glue and Oriental painting pigments on cotton
+animal glue and oriental painting pigments on cotton
 230 x 110 cm`,
           captionRight: `2026
 광목에 아교, 동양화 채색
@@ -164,7 +164,7 @@ Animal glue and Oriental painting pigments on cotton
           lineTo: "",
           koreanTitle: "태양과 나",
           captionLeft: `2026
-White Clay and Oriental painting pigments on paper
+white clay and oriental painting pigments on paper
 59 x 84 cm`,
           captionRight: `2026
 켄트지에 백토, 동양화 채색
@@ -182,17 +182,17 @@ White Clay and Oriental painting pigments on paper
 and plants`,
           place: [722, 700],
           lineTo: "facing the sun",
-          koreanTitle: "남색 거실과 화분",
-          captionLeft: `year
-materials
-size`,
-          captionRight: `연도
-재료
-크기`,
-          image: "",
-          textLeft: `about this work`,
-          textRight: `작품 설명`,
-          installationViews: [],
+          koreanTitle: "거실의 남색 벽지와 화분",
+          captionLeft: `2026
+animal glue and oriental painting pigments on hanji
+135 × 210 cm`,
+          captionRight: `2026
+연선지에 아교, 동양화 채색
+135 × 210 cm`,
+          image: "images/bluelivingroom.jpg",
+          textLeft: `Dark blue living room, plants and a deer. The hanji is so thin that if you put one upon another, the painting below shows within.  `,
+          textRight: `거실의 남색 벽지와 화분, 그리고 사슴. 연선지가 너무 얇아서 두 장을 겹쳐놓으면 아래 그림이 비친다. `,
+          installationViews: ["","images/installhanji4.jpeg","images/install hanji2.jpeg"],
         },
 
         {
