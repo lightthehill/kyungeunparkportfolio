@@ -192,7 +192,7 @@ animal glue and oriental painting pigments on hanji
           image: "images/bluelivingroom.jpg",
           textLeft: `Dark blue living room, plants and a deer. The hanji is so thin that if you put one upon another, the painting below shows within.  `,
           textRight: `거실의 남색 벽지와 화분, 그리고 사슴. 연선지가 너무 얇아서 두 장을 겹쳐놓으면 아래 그림이 비친다. `,
-          installationViews: ["images/room install 1.jpeg","images/room install 2.jpeg","images/installhanji4.jpeg","images/install hanji2.jpeg"],
+          installationViews: ["images/room install 1.jpeg","images/room install 2.jpeg",/*"images/installhanji4.jpeg"*/,"images/install hanji2.jpeg"],
         },
 
         {
