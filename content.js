@@ -221,10 +221,10 @@ Animal glue and Oriental painting pigments on hanji
           koreanTitle: "백색외성",
           captionLeft: `2026
 Oriental painting pigments on hanji
-25 x 25 cm`,
+15 x 15 cm`,
           captionRight: `2026
 연선지에 동양화 채색
-25 x 25 cm`,
+15 x 15 cm`,
           image: "images/whitedwarf.jpg",
           size: 37,
           textLeft: `Hanji collage. Cut out hanji paintings layered and backed on top of each other.`,
