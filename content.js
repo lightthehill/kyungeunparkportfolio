@@ -321,7 +321,7 @@ watercolor on paper
           captionRight: `2025
 종이에 수채
 21 x 29.7 cm`,
-          image: "images/memories.jpg","images/memories2.jpg"
+          image: "images/memories.jpg"
           textLeft: ``,
           textRight: ``,
           installationViews: [],
