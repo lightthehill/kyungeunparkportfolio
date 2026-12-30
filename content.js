@@ -48,7 +48,7 @@ const CONTENT = {
           lineTo: "i love watermelon seeds",
           koreanTitle: "버스 풍경",
           captionLeft: `2026
-Animal glue and Oriental painting pigments on cotton
+animal glue and oriental painting pigments on cotton
 164 × 234 cm`,
           captionRight: `2026
 광목에 아교, 동양화 채색
@@ -107,7 +107,7 @@ animal glue and oriental painting pigments on cotton
           lineTo: "",
           koreanTitle: "눈동자 너머로 보이는 세계",
           captionLeft: `2026
-white Clay and oriental painting pigments on paper
+white clay and oriental painting pigments on paper
 22.0 x 27.3 cm (x3)`,
           captionRight: `2026
 켄트지에 백토, 동양화 채색 
@@ -201,7 +201,7 @@ animal glue and oriental painting pigments on hanji
           lineTo: "",
           koreanTitle: "햇빛과 맞대기",
           captionLeft: `2026
-Animal glue and Oriental painting pigments on hanji
+animal glue and oriental painting pigments on hanji
 151 x 101 cm`,
           captionRight: `2026
 연선지에 아교, 동양화 채색
@@ -220,7 +220,7 @@ Animal glue and Oriental painting pigments on hanji
           lineTo: "",
           koreanTitle: "백색외성",
           captionLeft: `2026
-Oriental painting pigments on hanji
+oriental painting pigments on hanji
 15 x 15 cm`,
           captionRight: `2026
 연선지에 동양화 채색
@@ -238,7 +238,7 @@ Oriental painting pigments on hanji
           lineTo: "abstract",
           koreanTitle: "별과 새",
           captionLeft: `2026
-Oriental painting pigments on hanji
+oriental painting pigments on hanji
 22.7 × 15.8 cm`,
           captionRight: `2026
 연선지에 동양화 채색
@@ -256,7 +256,7 @@ Oriental painting pigments on hanji
           lineTo: "",
           koreanTitle: "추상",
           captionLeft: `2026
-Oriental painting pigments on hanji
+oriental painting pigments on hanji
 25 x 25 cm`,
           captionRight: `2026
 연선지에 동양화 채색
@@ -297,7 +297,7 @@ animation
 3분 15초`,
           image: "images/animation.jpeg",
           textLeft: `[link](https://youtu.be/vaPbOPkFJKg?si=1jluGtH1pFFqjJJm)`,
-          textRight: `작품 설명`,
+          textRight: ``,
           installationViews: [],
         },
 
@@ -314,16 +314,16 @@ animation
           title: "memories",
           place: [1236, 730],
           lineTo: "",
-          koreanTitle: "한글 제목",
-          captionLeft: `year
-materials
-size`,
-          captionRight: `연도
-재료
-크기`,
-          image: "",
-          textLeft: `about this work`,
-          textRight: `작품 설명`,
+          koreanTitle: "기억들",
+          captionLeft: `2025
+watercolor on paper
+21 x 29.7 cm`,
+          captionRight: `2025
+종이에 수채
+21 x 29.7 cm`,
+          image: "images/memories.jpg","images/memories2.jpg"
+          textLeft: ``,
+          textRight: ``,
           installationViews: [],
         },
 
