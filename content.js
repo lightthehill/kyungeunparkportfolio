@@ -192,7 +192,7 @@ animal glue and oriental painting pigments on hanji
           image: "images/bluelivingroom.jpg",
           textLeft: `Dark blue living room, plants and a deer. The hanji is so thin that if you put one upon another, the painting below shows within.  `,
           textRight: `거실의 남색 벽지와 화분, 그리고 사슴. 연선지가 너무 얇아서 두 장을 겹쳐놓으면 아래 그림이 비친다. `,
-          installationViews: ["","images/installhanji4.jpeg","images/install hanji2.jpeg"],
+          installationViews: ["images/room install 1.jpeg","images/room install 2.jpeg","images/installhanji4.jpeg","images/install hanji2.jpeg"],
         },
 
         {
@@ -209,8 +209,8 @@ Animal glue and Oriental painting pigments on hanji
           image: "images/facing the sun.jpg",
           size: 61,
           crop: [9, 12, 8.8, 12],
-          textLeft: `about this work`,
-          textRight: `작품 설명`,
+          textLeft: ``,
+          textRight: ``,
           installationViews: [],
         },
 
@@ -227,9 +227,9 @@ Oriental painting pigments on hanji
 25 x 25 cm`,
           image: "images/whitedwarf.jpg",
           size: 37,
-          textLeft: `about this work`,
-          textRight: `작품 설명`,
-          installationViews: [],
+          textLeft: `Hanji collage. Cut out hanji paintings layered and backed on top of each other.`,
+          textRight: `한지 콜라주. 한지 조각들을 오려서 겹치고, 배접했다.`,
+          installationViews: ["images/white dwarf install.jpeg"],
         },
 
         {
@@ -245,9 +245,9 @@ Oriental painting pigments on hanji
 22.7 × 15.8 cm`,
           image: "images/star bird.jpg",
           size: 25,
-          textLeft: `about this work`,
-          textRight: `작품 설명`,
-          installationViews: [],
+          textLeft: `Hanji collage. Cut out hanji paintings layered and backed on top of each other.`,
+          textRight: `한지 콜라주. 한지 조각들을 오려서 겹치고, 배접했다.`,
+          installationViews: ["images/star bird install.jpeg"],
         },
 
         {
@@ -263,8 +263,8 @@ Oriental painting pigments on hanji
 25 x 25 cm`,
           image: "images/abstract.jpg",
           size: 37,
-          textLeft: `about this work`,
-          textRight: `작품 설명`,
+          textLeft: `Hanji collage. Cut out hanji paintings layered and backed on top of each other.`,
+          textRight: `한지 콜라주. 한지 조각들을 오려서 겹치고, 배접했다.`,
           installationViews: [],
         },
 
