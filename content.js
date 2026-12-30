@@ -178,6 +178,24 @@ White Clay and Oriental painting pigments on paper
         },
 
         {
+          title: `dark blue living room
+and plants`,
+          place: [722, 700],
+          lineTo: "facing the sun",
+          koreanTitle: "남색 거실과 화분",
+          captionLeft: `year
+materials
+size`,
+          captionRight: `연도
+재료
+크기`,
+          image: "",
+          textLeft: `about this work`,
+          textRight: `작품 설명`,
+          installationViews: [],
+        },
+
+        {
           title: "facing the sun",
           place: [607, 794],
           lineTo: "",
@@ -321,9 +339,9 @@ size`,
     titleLeft: "Overlapping Light and Times",
     textLeft: `My work begins when I want to bring something from another time and space into the present.
 
-Living abroad as a child, and later as an exchange student, I experienced movement between places that left me with both a sense of longing and a feeling of time and space overlapping. In our minds, we move back and forth between past, present, and future. Just as light crosses a space as vast as the universe to show us scenes from the distant past, we also encounter different times physically.
+Living abroad as a child, and later as an exchange student, left me with both the sense of longing and the overlap of time and space. In our minds, we move back and forth between past, present, and future. We experience this physically, as light crosses a space as vast as the universe to show us scenes from the distant past.
 
-Drawings, photographs, images drawn from novels, and astronomical and abstract imagery coexist on a single surface. I work by applying many layers of pale color to heavily sized cotton cloth, thin hanji (traditional Korean paper), and paper coated with white clay. With each new layer, the paint may wash away or run, creating new impressions. The resulting images, in which past and present, everyday time and cosmic time translucently overlap, reveal the way I experience the world.`,
+Drawings, photographs, images drawn from novels, and astronomical and abstract images coexist on a single surface. I work by applying many layers of pale color to cotton cloth, thin hanji (traditional Korean paper) heavily sized with animal glue, and paper coated with white clay. With each new layer, the paint may wash away or run, creating new impressions. The resulting images, in which past and present, everyday life and the cosmos translucently overlap, reveal the way I experience the world.`,
 
     headingRight: "작가 노트",
     titleRight: "겹쳐진 빛과 시간들",
@@ -339,7 +357,7 @@ Drawings, photographs, images drawn from novels, and astronomical and abstract i
   cv: {
     headingLeft: "CV",
     titleLeft: "Kyungeun Park",
-    textLeft: `b. 2003, living & working in Seoul
+    textLeft: `b. 2003, based in Seoul
 
 Education
 present, BFA candidate, Oriental Painting, Hongik University, Seoul, Korea
